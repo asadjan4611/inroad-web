@@ -5340,7 +5340,7 @@ export interface operations {
                 authorization?: string | null;
             };
             path: {
-                provider: "apollo" | "gmail" | "hunter" | "openai" | "groq" | "modelscope" | "gemini";
+                provider: "apollo" | "gmail" | "hunter" | "prospeo" | "openai" | "groq" | "modelscope" | "gemini";
             };
             cookie?: never;
         };
@@ -5377,7 +5377,7 @@ export interface operations {
                 authorization?: string | null;
             };
             path: {
-                provider: "apollo" | "gmail" | "hunter" | "openai" | "groq" | "modelscope" | "gemini";
+                provider: "apollo" | "gmail" | "hunter" | "prospeo" | "openai" | "groq" | "modelscope" | "gemini";
             };
             cookie?: never;
         };

@@ -70,6 +70,18 @@ export const KNOWN_PROVIDERS = [
     authMode: "api_key",
     keyNote: null,
   },
+  {
+    provider: "prospeo",
+    label: "Prospeo",
+    category: "Contact data",
+    eyebrow: "Find verified emails",
+    description:
+      "Finds a person's verified work email from their name and company. Free plan includes " +
+      "100 lookups/month, and a lookup only counts when a verified email is found.",
+    logoSrc: null,
+    authMode: "api_key",
+    keyNote: null,
+  },
   aiModelProvider("openai"),
   aiModelProvider("gemini"),
   aiModelProvider("groq"),
